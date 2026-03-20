@@ -1,0 +1,17 @@
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\Facturando.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\Facturando.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\Facturando.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\Facturando.Infrastructure.AssemblyInfo.cs
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\Facturando.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\bin\Debug\net8.0\Facturando.Infrastructure.deps.json
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\bin\Debug\net8.0\Facturando.Infrastructure.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\bin\Debug\net8.0\Facturando.Infrastructure.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\bin\Debug\net8.0\Facturando.Application.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\bin\Debug\net8.0\Facturando.Domain.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\bin\Debug\net8.0\Facturando.Application.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\bin\Debug\net8.0\Facturando.Domain.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\Facturan.3BD9039C.Up2Date
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\Facturando.Infrastructure.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\refint\Facturando.Infrastructure.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\Facturando.Infrastructure.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Infrastructure\obj\Debug\net8.0\ref\Facturando.Infrastructure.dll

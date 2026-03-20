@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Facturando.Domain/1.0.0": {
+        "runtime": {
+          "Facturando.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Facturando.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

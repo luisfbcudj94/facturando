@@ -1,0 +1,80 @@
+<main class="layout">
+  <section class="card">
+    <h1>Facturando - Emisión electrónica</h1>
+    <p>Ingresa datos mínimos para emitir una factura y enviarla a tu API intermediaria.</p>
+
+    <form [formGroup]="invoiceForm" (ngSubmit)="issueInvoice()" class="form-grid">
+      <label>Prefijo <input type="text" formControlName="prefix" /></label>
+      <label>Número <input type="text" formControlName="number" /></label>
+      <label>Moneda <input type="text" formControlName="currency" /></label>
+      <label>Referencia cliente <input type="text" formControlName="clientReference" /></label>
+      <label>TestSetId (DIAN) <input type="text" formControlName="testSetId" /></label>
+      <label>SignedZipBase64 (opcional)
+        <textarea rows="3" formControlName="signedZipBase64"></textarea>
+      </label>
+
+      <div formGroupName="seller" class="subsection">
+        <h3>Vendedor</h3>
+        <label>NIT <input type="text" formControlName="documentNumber" /></label>
+        <label>Tipo doc <input type="text" formControlName="documentType" /></label>
+        <label>Nombre <input type="text" formControlName="name" /></label>
+        <label>Email <input type="email" formControlName="email" /></label>
+        <label>Dirección <input type="text" formControlName="address" /></label>
+        <label>Ciudad <input type="text" formControlName="city" /></label>
+        <label>País <input type="text" formControlName="countryCode" /></label>
+      </div>
+
+      <div formGroupName="buyer" class="subsection">
+        <h3>Comprador</h3>
+        <label>Documento <input type="text" formControlName="documentNumber" /></label>
+        <label>Tipo doc <input type="text" formControlName="documentType" /></label>
+        <label>Nombre <input type="text" formControlName="name" /></label>
+        <label>Email <input type="email" formControlName="email" /></label>
+        <label>Dirección <input type="text" formControlName="address" /></label>
+        <label>Ciudad <input type="text" formControlName="city" /></label>
+        <label>País <input type="text" formControlName="countryCode" /></label>
+      </div>
+
+      <div formArrayName="items" class="subsection">
+        <h3>Items</h3>
+        @for (item of items.controls; track $index) {
+          <div [formGroupName]="$index" class="item-row">
+            <input type="text" formControlName="code" placeholder="Código" />
+            <input type="text" formControlName="description" placeholder="Descripción" />
+            <input type="number" formControlName="quantity" placeholder="Cantidad" />
+            <input type="number" formControlName="unitPrice" placeholder="Valor unitario" />
+            <input type="number" formControlName="taxPercent" placeholder="IVA %" />
+            <button type="button" (click)="removeItem($index)">Quitar</button>
+          </div>
+        }
+
+        <button type="button" (click)="addItem()">Agregar item</button>
+      </div>
+
+      <p class="total">Total estimado: {{ total() }} COP</p>
+      <button type="submit" [disabled]="isSubmitting()">
+        {{ isSubmitting() ? 'Emitiendo...' : 'Emitir factura' }}
+      </button>
+    </form>
+
+    <p class="error" *ngIf="errorMessage()">{{ errorMessage() }}</p>
+
+    <div class="result" *ngIf="issueResult() as result">
+      <h3>Resultado emisión</h3>
+      <pre>{{ result | json }}</pre>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Consultar estado por TrackId</h2>
+    <form [formGroup]="statusForm" (ngSubmit)="getStatus()" class="status-box">
+      <input type="text" formControlName="trackId" placeholder="TrackId" />
+      <button type="submit">Consultar</button>
+    </form>
+
+    <div class="result" *ngIf="statusResult() as status">
+      <h3>Estado DIAN</h3>
+      <pre>{{ status | json }}</pre>
+    </div>
+  </section>
+</main>

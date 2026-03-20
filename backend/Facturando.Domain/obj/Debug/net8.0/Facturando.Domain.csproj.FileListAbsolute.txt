@@ -1,0 +1,11 @@
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\bin\Debug\net8.0\Facturando.Domain.deps.json
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\bin\Debug\net8.0\Facturando.Domain.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\bin\Debug\net8.0\Facturando.Domain.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\obj\Debug\net8.0\Facturando.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\obj\Debug\net8.0\Facturando.Domain.AssemblyInfoInputs.cache
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\obj\Debug\net8.0\Facturando.Domain.AssemblyInfo.cs
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\obj\Debug\net8.0\Facturando.Domain.csproj.CoreCompileInputs.cache
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\obj\Debug\net8.0\Facturando.Domain.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\obj\Debug\net8.0\refint\Facturando.Domain.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\obj\Debug\net8.0\Facturando.Domain.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Domain\obj\Debug\net8.0\ref\Facturando.Domain.dll

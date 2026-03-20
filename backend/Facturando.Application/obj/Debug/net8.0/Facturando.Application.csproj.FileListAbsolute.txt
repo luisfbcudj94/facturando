@@ -1,0 +1,15 @@
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\Facturando.Application.csproj.AssemblyReference.cache
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\Facturando.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\Facturando.Application.AssemblyInfoInputs.cache
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\Facturando.Application.AssemblyInfo.cs
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\Facturando.Application.csproj.CoreCompileInputs.cache
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\bin\Debug\net8.0\Facturando.Application.deps.json
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\bin\Debug\net8.0\Facturando.Application.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\bin\Debug\net8.0\Facturando.Application.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\bin\Debug\net8.0\Facturando.Domain.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\bin\Debug\net8.0\Facturando.Domain.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\Facturan.2D2548B7.Up2Date
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\Facturando.Application.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\refint\Facturando.Application.dll
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\Facturando.Application.pdb
+C:\Users\v-tgeethanat\Desktop\facturando\backend\Facturando.Application\obj\Debug\net8.0\ref\Facturando.Application.dll

@@ -1,0 +1,89 @@
+:host {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #1a1a1a;
+}
+
+.layout {
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  display: grid;
+  gap: 1rem;
+  padding: 0 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+input,
+textarea,
+button {
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.5rem;
+  border: 1px solid #bdbdbd;
+  font-size: 0.9rem;
+}
+
+button {
+  width: fit-content;
+  background: #0b57d0;
+  color: white;
+  border-color: #0b57d0;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.subsection {
+  border: 1px solid #ececec;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) auto;
+  gap: 0.5rem;
+}
+
+.total {
+  font-weight: 700;
+}
+
+.error {
+  color: #b00020;
+  font-weight: 600;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #f7f8fa;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ececec;
+}
+
+.status-box {
+  display: flex;
+  gap: 0.5rem;
+}
